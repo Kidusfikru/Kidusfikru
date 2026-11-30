@@ -1,46 +1,83 @@
-## Hi there 👋 I'm Kidus F. Aychiluhim
+<h1 align="center">Kidus Fikru Aychiluhim</h1>
 
-<!--
-**Kidusfikru/Kidusfikru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Senior Software Engineer · Applied AI &amp; LLM Systems · Full-Stack (TypeScript, React, Node.js)</h3>
 
-Here are some ideas to get you started:
+<p align="center">Addis Ababa, Ethiopia · Working remotely</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<h1 align="center">Hi 👋, I'm Kidus F. Aychiluhim</h1>
-<h3 align="center">🚀 Frontend Developer | Aspiring Full-Stack Engineer | Software Innovator I’m passionate about building scalable, user-friendly web applications that make a difference. With strong expertise in React, I’m currently expanding my backend knowledge with Node.js and the MERN stack. My goal is to create seamless digital experiences that drive impact.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kidusfikru&label=Profile%20views&color=0e75b6&style=flat" alt="kidusfikru" /> </p>
-
-- 🔭 I’m currently working on **Developing a platform for real-time driver search & tracking 🚗📍 Enhancing ERP systems to optimize business operations Refining my backend skills with MongoDB, Express, and Node.js**
-
-- 🌱 I’m currently learning **Cloud deployment strategies (AWS, Firebase, or DigitalOcean) Performance optimization for React applications**
-
-- 👯 I’m looking to collaborate on **Open to collaborating on React-based projects and full-stack applications**
-
-- 👨‍💻 All of my projects are available at [https://kidus-fikru.vercel.app/](https://kidus-fikru.vercel.app/)
-
-- 💬 Ask me about **Frontend development (React, Next.js, UI/UX) State management (Redux, Zustand, Context API) Backend fundamentals (Node.js, Express, MongoDB) API integration and performance optimization**
-
-- 📫 How to reach me **saintfikru@gmail.com | +251940206740**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/kidus-fikru-788000279/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/kidus-fikru-788000279/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://kidus-fikru.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-kidus--fikru.vercel.app-2B3FD6?style=flat&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/kidus-fikru/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-kidus--fikru-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:saintfikru@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-saintfikru%40gmail.com-0E1116?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kidusfikru&show_icons=true&locale=en&layout=compact" alt="kidusfikru" /></p>
+## About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kidusfikru&show_icons=true&locale=en" alt="kidusfikru" /></p>
+I'm a senior software engineer with 5+ years of experience building and leading production systems across Ethiopia, the UAE, the UK, and the US. Today I build applied AI systems. Before that I delivered enterprise platforms, a national-scale ERP rollout, and real-time tracking systems.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kidusfikru&" alt="kidusfikru" /></p>
+I'm open to remote roles in applied AI, full-stack engineering, and technical recruiting.
+
+## What I'm working on
+
+- **AI candidate-screening engine** at Veretin Group: a Python pipeline that combines hard-filter rules, local embeddings for pre-ranking, structured LLM rubric scoring, and guardrails that verify every claim against the source profile. It has screened 10,000+ profiles.
+- **Custom CRM and Applicant Tracking System** (Next.js, Node.js) for international recruitment pipelines.
+- **n8n automation workflows** that parse, filter, deduplicate, and sync candidate data across systems.
+
+## ⭐ Featured project: [recruiter-screener](https://github.com/Kidusfikru/recruiter-screener)
+
+A candidate-screening pipeline that ranks profiles cheaply first and spends LLM calls only where they matter.
+
+```mermaid
+flowchart LR
+    A[Recruiter search results] --> B[Hard-filter rules]
+    B --> C[Local embedding pre-rank]
+    C --> D[LLM rubric scoring]
+    D --> E[Evidence verification]
+    E --> F[Ranked shortlist]
+```
+
+- **Deterministic rules:** interval-union experience calculation and career-continuity checks.
+- **Local embeddings (Ollama)** pre-rank candidates at zero API cost.
+- **Structured LLM scoring (Gemini)** against a weighted rubric.
+- **Anti-hallucination guardrails:** quotes the model cites as evidence are checked against the raw profile text, and unverified claims are downgraded.
+- **Hash-based caching** avoids repeated inference calls.
+
+**Stack:** Python, pydantic v2, SQLite, httpx, Ollama, Gemini API
+
+## Other things I've built
+
+- **ERP platform** for a national construction group, integrating 8+ modules into one data environment (ASP.NET Core, EF Core, SQL Server)
+- **Real-time truck-tracking system** handling concurrent data streams
+- **Electronic Medical Record system** managing 127,000+ patient records for a community clinic (volunteer project)
+- **Live virtual events platform** with transactional consistency across concurrent sessions (Node.js, PostgreSQL)
+- **RAG and tool-use system** with embeddings-based retrieval and LLM function calling, built on local models
+
+More at [kidus-fikru.vercel.app](https://kidus-fikru.vercel.app/).
+
+## Tech stack
+
+<p>
+  <img alt="TypeScript, JavaScript, React, Next.js, Node.js, Python, C#, .NET, PostgreSQL, MongoDB, Docker, Kubernetes, Git, Google Cloud" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,cs,dotnet,postgres,mongodb,docker,kubernetes,git,gcp">
+</p>
+
+| | |
+|---|---|
+| **Languages and frameworks** | TypeScript / JavaScript, Python, C# / .NET Core, Node.js, React, Next.js, Angular |
+| **AI / LLM** | Embeddings, RAG, LLM function calling, structured-output evaluation, hallucination guardrails, Ollama, Gemini API, n8n |
+| **Data and backend** | PostgreSQL, SQL Server, MongoDB, SQLite, REST APIs, OAuth2, JWT, RBAC, Swagger / OpenAPI |
+| **Cloud and DevOps** | Docker, Kubernetes, GitLab CI/CD, Google Cloud, Git, Jira |
+| **Architecture** | Microservices, DDD, CQRS, event-driven design, high availability |
+
+## Ask me about
+
+- Building LLM features that don't hallucinate: embeddings, rubric scoring, evidence verification
+- Full-stack TypeScript with React, Next.js, and Node.js
+- Moving a monolith to microservices, ERP integration, and data migration
+- Hiring engineers: technical vetting, sourcing, and building recruiting tools
+
+## Get in touch
+
+- Email: [saintfikru@gmail.com](mailto:saintfikru@gmail.com)
+- LinkedIn: [linkedin.com/in/kidus-fikru](https://www.linkedin.com/in/kidus-fikru/)
+- Portfolio: [kidus-fikru.vercel.app](https://kidus-fikru.vercel.app/)
