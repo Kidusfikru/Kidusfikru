@@ -1,6 +1,6 @@
 <h1 align="center">Kidus Fikru Aychiluhim</h1>
 
-<h3 align="center">Senior Software Engineer · Applied AI &amp; LLM Systems · Full-Stack (TypeScript, React, Node.js)</h3>
+<h3 align="center">Senior Software Engineer · Applied AI &amp; LLM Systems · Full-Stack (TypeScript, React, Python, Node.js)</h3>
 
 <p align="center">Addis Ababa, Ethiopia · Working remotely</p>
 
